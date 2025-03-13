@@ -33,7 +33,7 @@ const About = () => {
           </div>
           <div className="order-1 md:order-2">
             <div className="relative rounded-lg overflow-hidden shadow-lg slide-in-element border border-nirva-gold/20">
-              <img alt="Artisan hand-pouring wax into candle container" className="w-full h-full object-cover" width={600} height={400} src="/lovable-uploads/2f7cd85e-8f7c-47cf-b809-0a7efe374506.jpg" />
+              <img alt="Artisan hand-pouring wax into candle container" width={600} height={400} src="/lovable-uploads/2f7cd85e-8f7c-47cf-b809-0a7efe374506.jpg" className="w-full h-full object-fill" />
             </div>
           </div>
         </div>
