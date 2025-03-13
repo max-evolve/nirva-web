@@ -1,5 +1,5 @@
 
-import { Flame, Leaf, Drop } from "lucide-react";
+import { Flame, Leaf, Droplets } from "lucide-react";
 
 const About = () => {
   return (
@@ -28,7 +28,7 @@ const About = () => {
             description="Ethically sourced materials and plastic-free packaging reflects our commitment to mindful consumption."
           />
           <FeatureCard 
-            icon={<Drop size={32} className="text-sand-800" />}
+            icon={<Droplets size={32} className="text-sand-800" />}
             title="Pure Scents"
             description="Essential oil blends crafted by master perfumers to create atmospheres that promote calm and presence."
           />
