@@ -1,4 +1,3 @@
-
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { Menu, X } from "lucide-react";
@@ -27,15 +26,8 @@ const Navbar = () => {
       }`}
     >
       <div className="container mx-auto px-6 md:px-12 flex justify-between items-center">
-        <Link to="/" className="flex items-center space-x-3">
-          <img 
-            src="/lovable-uploads/ea169099-2055-479a-9059-d144386f52e2.png" 
-            alt="Nirva Logo" 
-            className="h-10 md:h-12" 
-          />
-          <span className="font-serif text-xl md:text-2xl font-medium tracking-tight text-nirva-gold">
-            Nirva
-          </span>
+        <Link to="/" className="font-serif text-xl md:text-2xl font-medium tracking-tight text-nirva-gold">
+          Nirva
         </Link>
 
         {/* Desktop Navigation */}

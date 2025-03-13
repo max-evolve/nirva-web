@@ -13,11 +13,14 @@ const Hero = () => {
 
       <div className="container mx-auto px-6 md:px-12 relative z-10">
         <div className="max-w-3xl mx-auto text-center">
-          <img 
-            src="/lovable-uploads/ea169099-2055-479a-9059-d144386f52e2.png" 
-            alt="Nirva Logo" 
-            className="h-24 md:h-28 mx-auto mb-8 fade-in-element" 
-          />
+          <div className="relative mb-8 inline-block">
+            <div className="absolute inset-0 bg-nirva-black blur-xl rounded-full"></div>
+            <img 
+              src="/lovable-uploads/ea169099-2055-479a-9059-d144386f52e2.png" 
+              alt="Nirva Logo" 
+              className="h-24 md:h-28 relative z-10 fade-in-element" 
+            />
+          </div>
           <span className="subheading text-nirva-gold fade-in-element">Premium Mindfulness Candles</span>
           <h1 className="heading-1 mt-4 mb-6 text-white fade-in-element animation-delay-200">
             Light Your Path to Serenity

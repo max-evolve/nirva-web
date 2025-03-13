@@ -53,7 +53,7 @@ const About = () => {
           <div className="order-1 md:order-2">
             <div className="relative rounded-lg overflow-hidden shadow-lg slide-in-element border border-nirva-gold/20">
               <img
-                src="https://images.unsplash.com/photo-1608571424266-d2f246d73d88?q=80&w=1920&auto=format&fit=crop"
+                src="https://images.unsplash.com/photo-1608571424266-d2f246d73d88?q=80&w=800&auto=format&fit=crop"
                 alt="Artisan hand-pouring wax into candle container"
                 className="w-full h-full object-cover"
                 width={600}

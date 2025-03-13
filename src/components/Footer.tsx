@@ -1,4 +1,3 @@
-
 import { Link } from "react-router-dom";
 import { Facebook, Instagram, Twitter } from "lucide-react";
 
@@ -10,12 +9,7 @@ const Footer = () => {
       <div className="container mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 py-16 px-6 md:px-12">
           <div className="md:col-span-2">
-            <Link to="/" className="flex items-center space-x-3 mb-4">
-              <img 
-                src="/lovable-uploads/ea169099-2055-479a-9059-d144386f52e2.png" 
-                alt="Nirva Logo" 
-                className="h-12" 
-              />
+            <Link to="/" className="inline-block mb-4">
               <span className="font-serif text-2xl font-medium tracking-tight text-nirva-gold">
                 Nirva
               </span>
