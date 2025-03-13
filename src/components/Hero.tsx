@@ -1,4 +1,3 @@
-
 import Button from "@/components/ui-custom/Button";
 
 const Hero = () => {
@@ -28,21 +27,13 @@ const Hero = () => {
           <p className="paragraph mb-8 max-w-xl mx-auto text-white/80 fade-in-element animation-delay-300">
             Carefully crafted candles that transform your space into a sanctuary of calm and presence. Each flicker, a gentle reminder to return to the now.
           </p>
-          <div className="flex flex-col sm:flex-row justify-center gap-4 fade-in-element animation-delay-400">
-            <Button variant="primary" size="lg">
-              Shop Collection
-            </Button>
-            <Button variant="outline" size="lg" className="border-nirva-gold text-nirva-gold hover:bg-nirva-gold hover:text-nirva-black">
-              Our Process
-            </Button>
-          </div>
         </div>
 
         {/* Hero image */}
         <div className="mt-16 md:mt-24 max-w-4xl mx-auto slide-in-element animation-delay-500">
           <div className="relative aspect-[16/9] rounded-lg overflow-hidden shadow-lg border border-nirva-gold/20">
             <img
-              src="https://images.unsplash.com/photo-1608571423539-e951a50f317b?q=80&w=1920&auto=format&fit=crop"
+              src="/lovable-uploads/hero-candles.jpg"
               alt="Elegant candles arranged on a minimalist table"
               className="w-full h-full object-cover"
               width={1280}

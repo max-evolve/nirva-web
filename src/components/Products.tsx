@@ -1,4 +1,3 @@
-
 import Button from "@/components/ui-custom/Button";
 
 type Product = {
@@ -20,7 +19,7 @@ const featuredProducts: Product[] = [
     name: "Calm Meadow",
     description: "A blend of fresh grass, wildflowers, and a hint of morning dew.",
     price: 42,
-    image: "https://images.unsplash.com/photo-1602523961854-d8a3ec768588?q=80&w=800&auto=format&fit=crop",
+    image: "/lovable-uploads/candle1.jpg",
     burnTime: "50-60 hours",
     weight: "240g",
     top_notes: "Bergamot, Lemon",
@@ -32,7 +31,7 @@ const featuredProducts: Product[] = [
     name: "Dusk Meditation",
     description: "Warm amber and sandalwood create a perfect atmosphere for evening reflection.",
     price: 48,
-    image: "https://images.unsplash.com/photo-1603006905003-be475563bc59?q=80&w=800&auto=format&fit=crop",
+    image: "/lovable-uploads/candle2.jpg",
     burnTime: "55-65 hours",
     weight: "240g",
     top_notes: "Cardamom, Pink Pepper",
@@ -44,7 +43,7 @@ const featuredProducts: Product[] = [
     name: "Morning Ritual",
     description: "Invigorating blend of citrus and herbs to start your day with intention.",
     price: 42,
-    image: "https://images.unsplash.com/photo-1636104812946-d56acd09c054?q=80&w=800&auto=format&fit=crop",
+    image: "/lovable-uploads/candle3.jpg",
     burnTime: "50-60 hours",
     weight: "240g",
     top_notes: "Grapefruit, Bergamot",
@@ -75,12 +74,6 @@ const Products = () => {
               animationDelay={index * 100 + 200}
             />
           ))}
-        </div>
-
-        <div className="text-center mt-16">
-          <Button variant="primary" size="lg" className="fade-in-element animation-delay-500">
-            View All Products
-          </Button>
         </div>
       </div>
     </section>

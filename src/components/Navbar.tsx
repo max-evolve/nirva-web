@@ -34,7 +34,6 @@ const Navbar = () => {
         <nav className="hidden md:flex items-center space-x-8">
           <NavLink href="#about">About</NavLink>
           <NavLink href="#products">Products</NavLink>
-          <NavLink href="#journal">Journal</NavLink>
           <NavLink href="#contact">Contact</NavLink>
         </nav>
 
@@ -71,9 +70,6 @@ const Navbar = () => {
           </MobileNavLink>
           <MobileNavLink href="#products" onClick={() => setIsMobileMenuOpen(false)}>
             Products
-          </MobileNavLink>
-          <MobileNavLink href="#journal" onClick={() => setIsMobileMenuOpen(false)}>
-            Journal
           </MobileNavLink>
           <MobileNavLink href="#contact" onClick={() => setIsMobileMenuOpen(false)}>
             Contact

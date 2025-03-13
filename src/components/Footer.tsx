@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Facebook, Instagram, Twitter } from "lucide-react";
+import { Instagram } from "lucide-react";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -18,9 +18,7 @@ const Footer = () => {
               Premium handcrafted candles that transform your space into a sanctuary of calm and presence.
             </p>
             <div className="flex space-x-4">
-              <SocialLink href="https://instagram.com" icon={<Instagram size={18} />} label="Instagram" />
-              <SocialLink href="https://facebook.com" icon={<Facebook size={18} />} label="Facebook" />
-              <SocialLink href="https://twitter.com" icon={<Twitter size={18} />} label="Twitter" />
+              <SocialLink href="https://www.instagram.com/nirva.life" icon={<Instagram size={18} />} label="Instagram" />
             </div>
           </div>
 
@@ -29,7 +27,6 @@ const Footer = () => {
             <ul className="space-y-2">
               <FooterLink href="#about">About</FooterLink>
               <FooterLink href="#products">Products</FooterLink>
-              <FooterLink href="#journal">Journal</FooterLink>
               <FooterLink href="#contact">Contact</FooterLink>
             </ul>
           </div>
