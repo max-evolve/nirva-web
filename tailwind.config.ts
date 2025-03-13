@@ -1,4 +1,3 @@
-
 import type { Config } from "tailwindcss";
 
 export default {
@@ -63,7 +62,14 @@ export default {
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
 				},
-				// Custom colors for our candle shop
+				nirva: {
+					gold: '#D4B96A',
+					'gold-light': '#E6D192',
+					'gold-dark': '#B39A55',
+					black: '#111111',
+					'black-light': '#222222',
+					'black-dark': '#000000',
+				},
 				sand: {
 					50: '#FAF7F2',
 					100: '#F5EFE6',

@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
 
 @tailwind base;
@@ -7,33 +6,33 @@
 
 @layer base {
   :root {
-    --background: 30 25% 98%;
-    --foreground: 30 10% 15%;
+    --background: 0 0% 98%;
+    --foreground: 0 0% 7%;
 
-    --card: 30 25% 98%;
-    --card-foreground: 30 10% 15%;
+    --card: 0 0% 98%;
+    --card-foreground: 0 0% 7%;
 
-    --popover: 30 25% 98%;
-    --popover-foreground: 30 10% 15%;
+    --popover: 0 0% 98%;
+    --popover-foreground: 0 0% 7%;
 
-    --primary: 30 15% 25%;
-    --primary-foreground: 30 20% 98%;
+    --primary: 43 48% 62%;
+    --primary-foreground: 0 0% 7%;
 
-    --secondary: 30 10% 94%;
-    --secondary-foreground: 30 15% 25%;
+    --secondary: 0 0% 11%;
+    --secondary-foreground: 43 48% 62%;
 
-    --muted: 30 10% 92%;
-    --muted-foreground: 30 10% 45%;
+    --muted: 0 0% 92%;
+    --muted-foreground: 0 0% 40%;
 
-    --accent: 30 10% 92%;
-    --accent-foreground: 30 15% 25%;
+    --accent: 43 48% 62%;
+    --accent-foreground: 0 0% 7%;
 
     --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 30 20% 98%;
+    --destructive-foreground: 0 0% 98%;
 
-    --border: 30 15% 90%;
-    --input: 30 15% 90%;
-    --ring: 30 15% 80%;
+    --border: 43 48% 62%;
+    --input: 0 0% 90%;
+    --ring: 43 48% 62%;
 
     --radius: 0.5rem;
 
@@ -81,27 +80,31 @@
   }
 
   .btn-primary {
-    @apply px-6 py-3 bg-primary text-primary-foreground text-sm font-medium 
+    @apply px-6 py-3 bg-nirva-gold text-nirva-black text-sm font-medium 
            uppercase tracking-wide rounded-none inline-block
            transition-all duration-300 ease-out
-           hover:shadow-md hover:translate-y-[-2px]
-           focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2;
+           hover:bg-nirva-gold-light hover:shadow-md hover:translate-y-[-2px]
+           focus:outline-none focus:ring-2 focus:ring-nirva-gold focus:ring-offset-2;
   }
 
   .btn-secondary {
-    @apply px-6 py-3 bg-secondary text-primary text-sm font-medium 
+    @apply px-6 py-3 bg-nirva-black text-nirva-gold text-sm font-medium 
            uppercase tracking-wide rounded-none inline-block
            transition-all duration-300 ease-out
-           hover:bg-primary hover:text-primary-foreground
-           focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2;
+           hover:bg-nirva-black-light hover:text-nirva-gold-light
+           focus:outline-none focus:ring-2 focus:ring-nirva-gold focus:ring-offset-2;
   }
 
   .glass-card {
-    @apply bg-white/40 backdrop-blur-md border border-white/20 shadow-sm;
+    @apply bg-white/40 backdrop-blur-md border border-nirva-gold/20 shadow-sm;
   }
 
   .section-padding {
     @apply py-16 md:py-24 px-6 md:px-12 lg:px-24;
+  }
+
+  .nirva-card {
+    @apply bg-nirva-black/95 text-white border border-nirva-gold/30 shadow-lg;
   }
 
   .fade-in-element {
