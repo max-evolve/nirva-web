@@ -1,0 +1,101 @@
+
+import { Link } from "react-router-dom";
+import { Facebook, Instagram, Twitter } from "lucide-react";
+
+const Footer = () => {
+  const currentYear = new Date().getFullYear();
+
+  return (
+    <footer id="contact" className="bg-sand-900 text-white">
+      <div className="container mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-12 py-16 px-6 md:px-12">
+          <div className="md:col-span-2">
+            <Link to="/" className="font-serif text-2xl font-medium tracking-tight block mb-4">
+              Serenity
+            </Link>
+            <p className="text-white/70 mb-6 max-w-md">
+              Premium handcrafted candles that transform your space into a sanctuary of calm and presence.
+            </p>
+            <div className="flex space-x-4">
+              <SocialLink href="https://instagram.com" icon={<Instagram size={18} />} label="Instagram" />
+              <SocialLink href="https://facebook.com" icon={<Facebook size={18} />} label="Facebook" />
+              <SocialLink href="https://twitter.com" icon={<Twitter size={18} />} label="Twitter" />
+            </div>
+          </div>
+
+          <div>
+            <h4 className="text-lg font-medium mb-4">Navigation</h4>
+            <ul className="space-y-2">
+              <FooterLink href="#about">About</FooterLink>
+              <FooterLink href="#products">Products</FooterLink>
+              <FooterLink href="#journal">Journal</FooterLink>
+              <FooterLink href="#contact">Contact</FooterLink>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="text-lg font-medium mb-4">Information</h4>
+            <ul className="space-y-2">
+              <FooterLink href="/shipping">Shipping & Returns</FooterLink>
+              <FooterLink href="/faq">FAQ</FooterLink>
+              <FooterLink href="/terms">Terms & Conditions</FooterLink>
+              <FooterLink href="/privacy">Privacy Policy</FooterLink>
+            </ul>
+          </div>
+        </div>
+
+        <div className="border-t border-white/10 py-6 px-6 md:px-12">
+          <div className="flex flex-col md:flex-row justify-between items-center">
+            <p className="text-sm text-white/50">
+              © {currentYear} Serenity. All rights reserved.
+            </p>
+            <div className="mt-4 md:mt-0">
+              <p className="text-sm text-white/50">
+                Designed with mindfulness for mindfulness
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+};
+
+const SocialLink = ({ 
+  href, 
+  icon, 
+  label 
+}: { 
+  href: string; 
+  icon: React.ReactNode; 
+  label: string;
+}) => (
+  <a
+    href={href}
+    target="_blank"
+    rel="noopener noreferrer"
+    className="w-10 h-10 flex items-center justify-center rounded-full bg-white/5 hover:bg-white/10 transition-colors duration-300"
+    aria-label={label}
+  >
+    {icon}
+  </a>
+);
+
+const FooterLink = ({ 
+  href, 
+  children 
+}: { 
+  href: string; 
+  children: React.ReactNode;
+}) => (
+  <li>
+    <a 
+      href={href} 
+      className="text-white/70 hover:text-white transition-colors duration-300"
+    >
+      {children}
+    </a>
+  </li>
+);
+
+export default Footer;
