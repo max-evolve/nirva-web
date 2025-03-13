@@ -1,4 +1,5 @@
 import { Flame, Leaf, Droplets } from "lucide-react";
+
 const About = () => {
   return <section id="about" className="section-padding bg-nirva-black-light">
       <div className="container mx-auto">
@@ -33,13 +34,20 @@ const About = () => {
           </div>
           <div className="order-1 md:order-2">
             <div className="relative rounded-lg overflow-hidden shadow-lg slide-in-element border border-nirva-gold/20">
-              <img alt="Artisan hand-pouring wax into candle container" width={600} height={400} src="/lovable-uploads/2f7cd85e-8f7c-47cf-b809-0a7efe374506.jpg" className="w-full h-full object-fill" />
+              <img 
+                alt="Artisan hand-pouring wax into candle container" 
+                width={600} 
+                height={400} 
+                src="https://images.unsplash.com/photo-1624371696633-e9d8ad4b1610?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&h=400&q=80" 
+                className="w-full h-full object-cover" 
+              />
             </div>
           </div>
         </div>
       </div>
     </section>;
 };
+
 const FeatureCard = ({
   icon,
   title,
@@ -55,4 +63,5 @@ const FeatureCard = ({
       <p className="text-white/70">{description}</p>
     </div>;
 };
+
 export default About;

@@ -1,3 +1,4 @@
+
 import Button from "@/components/ui-custom/Button";
 
 const Hero = () => {
@@ -15,12 +16,11 @@ const Hero = () => {
           <div className="relative mb-8 inline-block">
             <div className="absolute inset-0 bg-nirva-black blur-xl rounded-full"></div>
             <img 
-              src="/lovable-uploads/ea169099-2055-479a-9059-d144386f52e2.png" 
+              src="/lovable-uploads/a53b8867-51ea-4360-826d-40c22d3c98a6.png" 
               alt="Nirva Logo" 
               className="h-24 md:h-28 relative z-10 fade-in-element" 
             />
           </div>
-          <span className="subheading text-nirva-gold fade-in-element">Premium Mindfulness Candles</span>
           <h1 className="heading-1 mt-4 mb-6 text-white fade-in-element animation-delay-200">
             Light Your Path to Serenity
           </h1>
@@ -33,7 +33,7 @@ const Hero = () => {
         <div className="mt-16 md:mt-24 max-w-4xl mx-auto slide-in-element animation-delay-500">
           <div className="relative aspect-[16/9] rounded-lg overflow-hidden shadow-lg border border-nirva-gold/20">
             <img
-              src="/lovable-uploads/hero-candles.jpg"
+              src="https://images.unsplash.com/photo-1608181831718-c9ffd8af707e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1280&h=720&q=80"
               alt="Elegant candles arranged on a minimalist table"
               className="w-full h-full object-cover"
               width={1280}

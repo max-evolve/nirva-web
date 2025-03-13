@@ -1,3 +1,4 @@
+
 import Button from "@/components/ui-custom/Button";
 
 type Product = {
@@ -19,7 +20,7 @@ const featuredProducts: Product[] = [
     name: "Calm Meadow",
     description: "A blend of fresh grass, wildflowers, and a hint of morning dew.",
     price: 42,
-    image: "/lovable-uploads/candle1.jpg",
+    image: "https://images.unsplash.com/photo-1646697139465-9b7fe8c793be?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=400&q=80",
     burnTime: "50-60 hours",
     weight: "240g",
     top_notes: "Bergamot, Lemon",
@@ -31,7 +32,7 @@ const featuredProducts: Product[] = [
     name: "Dusk Meditation",
     description: "Warm amber and sandalwood create a perfect atmosphere for evening reflection.",
     price: 48,
-    image: "/lovable-uploads/candle2.jpg",
+    image: "https://images.unsplash.com/photo-1639872094735-37b91cbe719a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=400&q=80",
     burnTime: "55-65 hours",
     weight: "240g",
     top_notes: "Cardamom, Pink Pepper",
@@ -43,7 +44,7 @@ const featuredProducts: Product[] = [
     name: "Morning Ritual",
     description: "Invigorating blend of citrus and herbs to start your day with intention.",
     price: 42,
-    image: "/lovable-uploads/candle3.jpg",
+    image: "https://images.unsplash.com/photo-1644514135118-9a77a82f0fcd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=400&q=80",
     burnTime: "50-60 hours",
     weight: "240g",
     top_notes: "Grapefruit, Bergamot",

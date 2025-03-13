@@ -1,3 +1,4 @@
+
 import { Link } from "react-router-dom";
 import { Instagram } from "lucide-react";
 
@@ -10,9 +11,13 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 py-16 px-6 md:px-12">
           <div className="md:col-span-2">
             <Link to="/" className="inline-block mb-4">
-              <span className="font-serif text-2xl font-medium tracking-tight text-nirva-gold">
-                Nirva
-              </span>
+              <div className="flex items-center">
+                <img 
+                  src="/lovable-uploads/a53b8867-51ea-4360-826d-40c22d3c98a6.png" 
+                  alt="Nirva Logo" 
+                  className="h-12 w-12 object-contain" 
+                />
+              </div>
             </Link>
             <p className="text-white/70 mb-6 max-w-md">
               Premium handcrafted candles that transform your space into a sanctuary of calm and presence.
